@@ -1,4 +1,4 @@
-# Motor de inferencia en español — Segundo y tercer parcial
+# Motor de inferencia en español Actualizacion del 3er parcial
 
 Extensión del proyecto original. Se conservan el parser de español, la tabla de átomos, la representación de fórmulas y el tableau semántico del segundo parcial. Se añaden encadenamiento hacia adelante, encadenamiento hacia atrás y una interfaz opcional de voz.
 
